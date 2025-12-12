@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оплата через платіжний шлюз</title>
+</head>
+<body>
+<h2>Форма оплати</h2>
+
+<form id="payment-form">
+    <label for="card">Номер картки:</label><br>
+    <input type="text" id="card" placeholder="Номер картки" required><br><br>
+
+    <label for="name">Ім'я власника:</label><br>
+    <input type="text" id="name" placeholder="Ім'я власника" required><br><br>
+
+    <label for="cvv">CVV:</label><br>
+    <input type="text" id="cvv" placeholder="CVV" required><br><br>
+
+    <button type="submit">Оплатити</button>
+</form>
+
+<p id="result"></p>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+<script src="/payment.js"></script>
+</body>
+</html>
